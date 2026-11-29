@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-11-29 04:13:09",
-    "total": 4,
+    "updated_at": "2026-11-29 10:43:49",
+    "total": 3,
     "counts": {
         "alio": 2,
-        "saramin": 2,
+        "saramin": 1,
         "jobkorea": 0
     },
     "jobs": [
@@ -17,7 +17,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "무기계약직",
-            "deadline": "26.12.11 D-12",
+            "deadline": "26.12.11 D-11",
             "reg_date": "2026.11.27",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=307560"
@@ -32,7 +32,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "비정규직 \r\n\t\t\t\t\t\t\t\t\t\t외 1",
-            "deadline": "26.12.11 D-12",
+            "deadline": "26.12.11 D-11",
             "reg_date": "2026.11.27",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=307550"
@@ -48,24 +48,9 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "채용시",
-            "reg_date": "11시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55697851"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)관악",
-            "title": "[동탄역골프장]리베라cc 업무지원팀 사무직 채용",
-            "type": "기술지원, 총무, 안전관리자",
-            "location": "경기 화성시",
-            "career": "경력무관 · 정규직",
-            "education": "대학교(4년)↑",
-            "employment": "정보 없음",
-            "deadline": "채용시",
             "reg_date": "18시간 전 등록",
             "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55696889"
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55697851"
         }
     ]
 }
