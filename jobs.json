@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-11-30 04:38:09",
-    "total": 2,
+    "updated_at": "2026-11-30 11:18:16",
+    "total": 3,
     "counts": {
         "alio": 2,
-        "saramin": 0,
+        "saramin": 1,
         "jobkorea": 0
     },
     "jobs": [
@@ -17,7 +17,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "무기계약직",
-            "deadline": "26.12.11 D-11",
+            "deadline": "26.12.11 D-10",
             "reg_date": "2026.11.27",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=307560"
@@ -32,10 +32,25 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "비정규직 \r\n\t\t\t\t\t\t\t\t\t\t외 1",
-            "deadline": "26.12.11 D-11",
+            "deadline": "26.12.11 D-10",
             "reg_date": "2026.11.27",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=307550"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)정데이타시스템",
+            "title": "죽전 IDC 야간 네트워크 엔지니어 채용",
+            "type": "네트워크, 방화벽, 인프라 외",
+            "location": "경기 용인시 수지구",
+            "career": "신입 · 경력 · 정규직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~12.30(수)",
+            "reg_date": "2시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55701074"
         }
     ]
 }
