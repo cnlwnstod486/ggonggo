@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-05 13:55:08",
-    "total": 5,
+    "updated_at": "2026-12-05 23:48:43",
+    "total": 1,
     "counts": {
         "alio": 1,
-        "saramin": 4,
+        "saramin": 0,
         "jobkorea": 0
     },
     "jobs": [
@@ -21,66 +21,6 @@
             "reg_date": "2026.12.04",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=307842"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)오픈갤러리",
-            "title": "AX 개발자-산업기능요원 채용 (12월 즉시 병특 시작)",
-            "type": "기술지원, 백엔드/서버개발, 웹개발 외",
-            "location": "서울 성동구",
-            "career": "경력무관 · 정규직 외",
-            "education": "고졸↑",
-            "employment": "정보 없음",
-            "deadline": "~01.03(일)",
-            "reg_date": "21시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55758070"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "케이투코리아(주)",
-            "title": "[케이투코리아그룹] 12월 각 부문 신입/경력사원 채용",
-            "type": "보안컨설팅, 앱개발, 웹개발 외",
-            "location": "서울전체 외",
-            "career": "신입 · 경력 · 정규직 외",
-            "education": "대학교(4년)↑",
-            "employment": "정보 없음",
-            "deadline": "~12.25(금)",
-            "reg_date": "22시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55757257"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "영등포농업협동조합",
-            "title": "영등포농협 일반계약직 (IT기획.운영) 채용공고",
-            "type": "기술지원, 앱개발, 웹개발",
-            "location": "서울 영등포구",
-            "career": "경력무관 · 계약직",
-            "education": "학력무관",
-            "employment": "정보 없음",
-            "deadline": "~01.03(일)",
-            "reg_date": "22시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55757149"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)에이텍",
-            "title": "[에이텍/판교] 각 부문 신입/경력사원 모집",
-            "type": "기술지원, 앱개발, 유지보수 외",
-            "location": "경기 성남시 분당구 외",
-            "career": "신입 · 경력 · 정규직",
-            "education": "학력무관",
-            "employment": "정보 없음",
-            "deadline": "~12.13(일)",
-            "reg_date": "22시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55756787&adsCategoryItem=effect_bold&"
         }
     ]
 }
