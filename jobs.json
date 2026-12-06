@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-06 13:33:08",
-    "total": 1,
+    "updated_at": "2026-12-06 23:47:05",
+    "total": 2,
     "counts": {
         "alio": 1,
-        "saramin": 0,
+        "saramin": 1,
         "jobkorea": 0
     },
     "jobs": [
@@ -21,6 +21,21 @@
             "reg_date": "2026.12.04",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=307842"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "주식회사현대테크브릿지",
+            "title": "백화점 전산관리 직원채용 (신입1명)",
+            "type": "기술지원, 유지보수, 정보보안",
+            "location": "서울 성북구",
+            "career": "신입 · 정규직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~01.05(화)",
+            "reg_date": "5시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55766021"
         }
     ]
 }
