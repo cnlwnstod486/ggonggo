@@ -1,10 +1,26 @@
 {
-    "updated_at": "2026-12-13 12:25:40",
-    "total": 0,
+    "updated_at": "2026-12-14 05:30:49",
+    "total": 1,
     "counts": {
         "alio": 0,
-        "saramin": 0,
+        "saramin": 1,
         "jobkorea": 0
     },
-    "jobs": []
+    "jobs": [
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "파워에이치알",
+            "title": "[코스피-신용평가업체] 정보보안기획-레드팀 (경력 3년 - 7년)",
+            "type": "보안컨설팅, 정보보안, 모의해킹 외",
+            "location": "서울 영등포구",
+            "career": "신입 · 경력 · 정규직",
+            "education": "대학교(4년)↑",
+            "employment": "정보 없음",
+            "deadline": "~12.28(월)",
+            "reg_date": "15시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55826594"
+        }
+    ]
 }
