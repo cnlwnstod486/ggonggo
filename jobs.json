@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-18 17:58:43",
-    "total": 9,
+    "updated_at": "2026-12-19 00:34:54",
+    "total": 13,
     "counts": {
         "alio": 3,
-        "saramin": 6,
+        "saramin": 10,
         "jobkorea": 0
     },
     "jobs": [
@@ -55,6 +55,66 @@
         {
             "site": "saramin",
             "site_name": "사람인",
+            "company": "한국정보인증(주)",
+            "title": "한국정보인증 서비스 개발 및 운영 부문 채용전제형 인턴십 채용",
+            "type": "백엔드/서버개발, 웹개발, 유지보수 외",
+            "location": "경기 성남시 수정구",
+            "career": "경력무관 · 인턴직",
+            "education": "대학교(4년)↑",
+            "employment": "정보 없음",
+            "deadline": "~12.28(월)",
+            "reg_date": "4시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55881790"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "오토시맨틱스(주)",
+            "title": "AI기반 자율운전빌딩 [오토시맨틱스] 27년도 SW개발모집",
+            "type": "백엔드/서버개발",
+            "location": "서울 성동구",
+            "career": "경력무관 · 정규직 외",
+            "education": "대학교(4년)↑",
+            "employment": "정보 없음",
+            "deadline": "상시채용",
+            "reg_date": "4시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55881737"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)엘리스",
+            "title": "[엘리스] 인프라 분야별 채용 (시스템 / 네트워크 / SRE)",
+            "type": "기술지원, 백엔드/서버개발, 보안컨설팅 외",
+            "location": "서울 강남구",
+            "career": "경력무관 · 정규직",
+            "education": "대학교(4년)↑",
+            "employment": "정보 없음",
+            "deadline": "~12.31(목)",
+            "reg_date": "6시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55881480"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)티씨제이시스템",
+            "title": "(주)티씨제이시스템 키오스크·POS 설치/A/S 필드엔지니어 채용 공고",
+            "type": "기술지원, 유지보수",
+            "location": "경기 김포시",
+            "career": "경력무관 · 정규직",
+            "education": "학력무관",
+            "employment": "정보 없음",
+            "deadline": "~01.17(일)",
+            "reg_date": "7시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55880608"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
             "company": "(주)씨아이템프러리",
             "title": "[현대카드/본사]단기카드Collection팀-데이터추출/현황관리(SQL)",
             "type": "기술지원, 데이터분석가, SQL 외",
@@ -63,7 +123,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.15(금)",
-            "reg_date": "1시간 전 등록",
+            "reg_date": "8시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55880209"
         },
@@ -78,7 +138,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.16(토)",
-            "reg_date": "3시간 전 등록",
+            "reg_date": "9시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55878873&adsCategoryItem=effect_bold&"
         },
@@ -93,7 +153,7 @@
             "education": "대학(2,3년)↑",
             "employment": "정보 없음",
             "deadline": "~01.17(일)",
-            "reg_date": "6시간 전 등록",
+            "reg_date": "12시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55877137"
         },
@@ -108,9 +168,24 @@
             "education": "고졸↑",
             "employment": "정보 없음",
             "deadline": "~12.31(목)",
-            "reg_date": "6시간 전 등록",
+            "reg_date": "13시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55876632"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "국제전기(주)",
+            "title": "국제전기(주) 상반기 부문별 신입/경력 채용",
+            "type": "백엔드/서버개발, 유지보수, 네트워크 외",
+            "location": "충북 음성군 외",
+            "career": "신입 · 경력 · 정규직",
+            "education": "학력무관",
+            "employment": "정보 없음",
+            "deadline": "~02.16(화)",
+            "reg_date": "13시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55876260&adsCategoryItem=effect_bold&"
         },
         {
             "site": "saramin",
@@ -123,24 +198,9 @@
             "education": "대학(2,3년)↑",
             "employment": "정보 없음",
             "deadline": "~01.17(일)",
-            "reg_date": "7시간 전 등록",
+            "reg_date": "14시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55875624"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)씨아이템프러리",
-            "title": "[현대카드/본사] 카드상담팀- 데이터/실적분석관리",
-            "type": "데이터분석가, 데이터라벨링, 데이터시각화 외",
-            "location": "서울전체 외",
-            "career": "경력무관 · 계약직",
-            "education": "학력무관",
-            "employment": "정보 없음",
-            "deadline": "~01.01(금)",
-            "reg_date": "23시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55870758"
         }
     ]
 }
