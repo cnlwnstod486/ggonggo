@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-19 06:22:40",
-    "total": 13,
+    "updated_at": "2026-12-19 11:52:38",
+    "total": 9,
     "counts": {
         "alio": 3,
-        "saramin": 10,
+        "saramin": 6,
         "jobkorea": 0
     },
     "jobs": [
@@ -17,7 +17,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "비정규직",
-            "deadline": "27.01.03 D-15",
+            "deadline": "27.01.03 D-14",
             "reg_date": "2026.12.17",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308170"
@@ -32,7 +32,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "비정규직 \r\n\t\t\t\t\t\t\t\t\t\t외 1",
-            "deadline": "26.12.31 D-12",
+            "deadline": "26.12.31 D-11",
             "reg_date": "2026.12.17",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308156"
@@ -47,7 +47,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "정규직",
-            "deadline": "26.12.31 D-12",
+            "deadline": "26.12.31 D-11",
             "reg_date": "2026.12.16",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308125"
@@ -63,7 +63,7 @@
             "education": "대학교(4년)↑",
             "employment": "정보 없음",
             "deadline": "~12.28(월)",
-            "reg_date": "10시간 전 등록",
+            "reg_date": "15시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55881790"
         },
@@ -78,7 +78,7 @@
             "education": "대학교(4년)↑",
             "employment": "정보 없음",
             "deadline": "상시채용",
-            "reg_date": "10시간 전 등록",
+            "reg_date": "16시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55881737"
         },
@@ -93,7 +93,7 @@
             "education": "대학교(4년)↑",
             "employment": "정보 없음",
             "deadline": "~12.31(목)",
-            "reg_date": "11시간 전 등록",
+            "reg_date": "17시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55881480"
         },
@@ -108,7 +108,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.17(일)",
-            "reg_date": "13시간 전 등록",
+            "reg_date": "18시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55880608"
         },
@@ -123,7 +123,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.15(금)",
-            "reg_date": "13시간 전 등록",
+            "reg_date": "19시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55880209"
         },
@@ -138,69 +138,9 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.16(토)",
-            "reg_date": "15시간 전 등록",
+            "reg_date": "21시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55878873&adsCategoryItem=effect_bold&"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)비트컴퓨터",
-            "title": "[비트컴퓨터] 병원 EMR 구축·기술지원(SE) 채용",
-            "type": "기술지원, 유지보수, Delphi 외",
-            "location": "서울 서초구",
-            "career": "경력무관 · 정규직",
-            "education": "대학(2,3년)↑",
-            "employment": "정보 없음",
-            "deadline": "~01.17(일)",
-            "reg_date": "18시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55877137"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)케이씨이노베이션",
-            "title": "2026년 각 부문별 신입/경력 채용",
-            "type": "SE(시스템엔지니어), 기술영업, 영업관리 외",
-            "location": "경기 화성시 외",
-            "career": "신입 · 경력 · 정규직",
-            "education": "고졸↑",
-            "employment": "정보 없음",
-            "deadline": "~12.31(목)",
-            "reg_date": "19시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55876632"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "국제전기(주)",
-            "title": "국제전기(주) 상반기 부문별 신입/경력 채용",
-            "type": "백엔드/서버개발, 유지보수, 네트워크 외",
-            "location": "충북 음성군 외",
-            "career": "신입 · 경력 · 정규직",
-            "education": "학력무관",
-            "employment": "정보 없음",
-            "deadline": "~02.16(화)",
-            "reg_date": "19시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55876260&adsCategoryItem=effect_bold&"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)대화감정평가법인",
-            "title": "(주)대화감정평가법인 본사 전산정보팀 신입사원 채용",
-            "type": "pc유지보수",
-            "location": "서울 서초구",
-            "career": "신입 · 정규직",
-            "education": "대학(2,3년)↑",
-            "employment": "정보 없음",
-            "deadline": "~01.17(일)",
-            "reg_date": "20시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55875624"
         }
     ]
 }
