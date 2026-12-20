@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-20 17:49:09",
-    "total": 3,
+    "updated_at": "2026-12-20 23:56:05",
+    "total": 2,
     "counts": {
         "alio": 2,
-        "saramin": 1,
+        "saramin": 0,
         "jobkorea": 0
     },
     "jobs": [
@@ -36,21 +36,6 @@
             "reg_date": "2026.12.17",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308156"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "진수랩스 주식회사",
-            "title": "진수랩스 주식회사에서 회계세무 소프트웨어 기획·개발 함께해요",
-            "type": "앱개발, 웹개발, 서비스기획 외",
-            "location": "서울 영등포구",
-            "career": "경력무관 · 정규직",
-            "education": "학력무관",
-            "employment": "정보 없음",
-            "deadline": "~01.18(월)",
-            "reg_date": "23시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55885927"
         }
     ]
 }
