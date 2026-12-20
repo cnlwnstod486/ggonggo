@@ -1,10 +1,26 @@
 {
-    "updated_at": "2026-12-21 03:58:01",
-    "total": 0,
+    "updated_at": "2026-12-21 08:59:37",
+    "total": 1,
     "counts": {
         "alio": 0,
-        "saramin": 0,
+        "saramin": 1,
         "jobkorea": 0
     },
-    "jobs": []
+    "jobs": [
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "한국오바라(주)",
+            "title": "전산담당자 채용",
+            "type": "Windows, .NET, HTML 외",
+            "location": "경기 화성시",
+            "career": "경력무관 · 정규직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~01.20(수)",
+            "reg_date": "1시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55888193"
+        }
+    ]
 }
