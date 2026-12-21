@@ -1,12 +1,72 @@
 {
-    "updated_at": "2026-12-21 08:59:37",
-    "total": 1,
+    "updated_at": "2026-12-21 13:02:07",
+    "total": 5,
     "counts": {
         "alio": 0,
-        "saramin": 1,
+        "saramin": 5,
         "jobkorea": 0
     },
     "jobs": [
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "대한한의사협회",
+            "title": "대한한의사협회 직원모집 공고(정보통신사업팀-기술지원)",
+            "type": "기술지원",
+            "location": "서울 강서구",
+            "career": "경력무관 · 정규직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~12.30(수)",
+            "reg_date": "1시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55892142"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)케이와이엠로보틱스",
+            "title": "서비스데스크(IT Helpdesk) SR 팀원",
+            "type": "기술지원, 유지보수, SE(시스템엔지니어)",
+            "location": "서울 종로구",
+            "career": "경력무관 · 정규직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~01.20(수)",
+            "reg_date": "2시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55890705"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)나인테크",
+            "title": "(주)나인테크 전산/네트워크 관리자 채용",
+            "type": "유지보수, 정보보안",
+            "location": "경기 평택시",
+            "career": "경력무관 · 정규직",
+            "education": "대학교(4년)↑",
+            "employment": "정보 없음",
+            "deadline": "~01.20(수)",
+            "reg_date": "3시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55889302"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)콘텐츠브릿지",
+            "title": "[신입/경력] 클라우드(Cloud) 영업 담당자 모집",
+            "type": "솔루션, 인프라, 클라우드 외",
+            "location": "서울 강남구",
+            "career": "경력무관 · 정규직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~01.20(수)",
+            "reg_date": "4시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55888827"
+        },
         {
             "site": "saramin",
             "site_name": "사람인",
@@ -18,7 +78,7 @@
             "education": "대학(2,3년)↑",
             "employment": "정보 없음",
             "deadline": "~01.20(수)",
-            "reg_date": "1시간 전 등록",
+            "reg_date": "5시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55888193"
         }
