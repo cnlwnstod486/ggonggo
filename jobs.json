@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-24 03:19:54",
+    "updated_at": "2026-12-24 09:59:03",
     "total": 13,
     "counts": {
         "alio": 3,
@@ -17,7 +17,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "정규직",
-            "deadline": "27.01.05 D-12",
+            "deadline": "27.01.05 D-11",
             "reg_date": "2026.12.22",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308271"
@@ -32,7 +32,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "무기계약직 \r\n\t\t\t\t\t\t\t\t\t\t외 1",
-            "deadline": "27.01.05 D-12",
+            "deadline": "27.01.05 D-11",
             "reg_date": "2026.12.21",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308236"
@@ -47,10 +47,25 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "비정규직",
-            "deadline": "27.01.05 D-12",
+            "deadline": "27.01.05 D-11",
             "reg_date": "2026.12.21",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308231"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)케이원",
+            "title": "삼성전자 OA 유지보수 채용(연수원)",
+            "type": "유지보수, H/W, S/W 외",
+            "location": "경기 용인시 기흥구",
+            "career": "경력무관 · 정규직",
+            "education": "학력무관",
+            "employment": "정보 없음",
+            "deadline": "~01.23(토)",
+            "reg_date": "1시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55919717"
         },
         {
             "site": "saramin",
@@ -63,7 +78,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.22(금)",
-            "reg_date": "10시간 전 등록",
+            "reg_date": "17시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55917792"
         },
@@ -78,7 +93,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~02.21(일)",
-            "reg_date": "10시간 전 등록",
+            "reg_date": "17시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55917698"
         },
@@ -93,24 +108,24 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.15(금)",
-            "reg_date": "12시간 전 등록",
+            "reg_date": "19시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55916420"
         },
         {
             "site": "saramin",
             "site_name": "사람인",
-            "company": "(주)엠지전자",
-            "title": "생산기술팀(전산파트) 팀원 모집",
-            "type": "유지보수, 정보보안, 네트워크",
-            "location": "경기 평택시",
-            "career": "경력무관 · 정규직",
-            "education": "고졸↑",
+            "company": "(재)중소조선연구원관심기업 등록",
+            "title": "2026년 중소조선연구원 하반기 수시채용 모집공고",
+            "type": "백엔드/서버개발, 정보보안, ICT컨설팅 외",
+            "location": "부산 강서구 외",
+            "career": "신입 · 경력 · 정규직 외",
+            "education": "대학교(4년)↑",
             "employment": "정보 없음",
-            "deadline": "~02.21(일)",
-            "reg_date": "12시간 전 등록",
+            "deadline": "~01.04(월)",
+            "reg_date": "19시간 전 등록",
             "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55916305"
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55916014"
         },
         {
             "site": "saramin",
@@ -123,7 +138,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.22(금)",
-            "reg_date": "16시간 전 등록",
+            "reg_date": "23시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55913894"
         },
@@ -138,7 +153,7 @@
             "education": "대학교(4년)↑",
             "employment": "정보 없음",
             "deadline": "D-5",
-            "reg_date": "16시간 전 등록",
+            "reg_date": "23시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55913799"
         },
@@ -153,7 +168,7 @@
             "education": "대학(2,3년)↑",
             "employment": "정보 없음",
             "deadline": "D-7",
-            "reg_date": "16시간 전 등록",
+            "reg_date": "23시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55913692"
         },
@@ -168,7 +183,7 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.15(금)",
-            "reg_date": "16시간 전 등록",
+            "reg_date": "23시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55913678"
         },
@@ -183,24 +198,9 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.12(화)",
-            "reg_date": "17시간 전 등록",
+            "reg_date": "23시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55913547&adsCategoryItem=effect_bold&"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "㈜씨엔티드림",
-            "title": "씨엔티드림 IT담당자 정규직 모집",
-            "type": "웹개발, 유지보수, 정보보안 외",
-            "location": "충남 천안시 서북구 외",
-            "career": "경력무관 · 정규직",
-            "education": "대학교(4년)↑",
-            "employment": "정보 없음",
-            "deadline": "~01.22(금)",
-            "reg_date": "17시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55913355"
         }
     ]
 }
