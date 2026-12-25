@@ -1,56 +1,10 @@
 {
-    "updated_at": "2026-12-25 21:44:53",
-    "total": 3,
+    "updated_at": "2026-12-26 05:18:32",
+    "total": 0,
     "counts": {
-        "alio": 1,
-        "saramin": 2,
+        "alio": 0,
+        "saramin": 0,
         "jobkorea": 0
     },
-    "jobs": [
-        {
-            "site": "alio",
-            "site_name": "알리오",
-            "company": "강원대학교병원",
-            "title": "2027-03(일반직·원무직) 채용 공고",
-            "type": "공공기관 채용",
-            "location": "강원",
-            "career": "정보 없음",
-            "education": "정보 없음",
-            "employment": "정규직",
-            "deadline": "27.01.05 D-10",
-            "reg_date": "2026.12.22",
-            "status": "진행중",
-            "link": "https://job.alio.go.kr/recruitview.do?idx=308271"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "산일전기(주)",
-            "title": "[DXTeam] 제조 IT 시스템 및 설계 자동화 개발자 채용",
-            "type": "웹개발, SI개발, 모델링 외",
-            "location": "경기 안산시 단원구",
-            "career": "경력무관 · 정규직",
-            "education": "대학교(4년)↑",
-            "employment": "정보 없음",
-            "deadline": "채용시",
-            "reg_date": "5시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55932277"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)퓨처젠커머스",
-            "title": "[여주프리미엄아울렛] 전산실 상주근무자 채용(POS,타블릿)",
-            "type": "유지보수",
-            "location": "경기 여주시",
-            "career": "경력무관 · 정규직",
-            "education": "고졸↑",
-            "employment": "정보 없음",
-            "deadline": "~01.24(일)",
-            "reg_date": "9시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55931911"
-        }
-    ]
+    "jobs": []
 }
