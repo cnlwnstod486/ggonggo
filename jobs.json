@@ -1,9 +1,9 @@
 {
-    "updated_at": "2026-12-26 18:11:36",
-    "total": 2,
+    "updated_at": "2026-12-27 02:03:30",
+    "total": 1,
     "counts": {
         "alio": 0,
-        "saramin": 2,
+        "saramin": 1,
         "jobkorea": 0
     },
     "jobs": [
@@ -18,24 +18,9 @@
             "education": "학력무관",
             "employment": "정보 없음",
             "deadline": "~01.25(월)",
-            "reg_date": "2시간 전 등록",
+            "reg_date": "10시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55935139"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)더좋은사람",
-            "title": "e모빌리티 관련업무",
-            "type": "기술지원, 사무직, 물류관리 외",
-            "location": "경기 화성시",
-            "career": "경력무관 · 계약직",
-            "education": "고졸↑",
-            "employment": "정보 없음",
-            "deadline": "~01.25(월)",
-            "reg_date": "18시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55933861"
         }
     ]
 }
