@@ -1,12 +1,27 @@
 {
-    "updated_at": "2026-12-26 09:43:05",
-    "total": 3,
+    "updated_at": "2026-12-26 18:11:36",
+    "total": 2,
     "counts": {
         "alio": 0,
-        "saramin": 3,
+        "saramin": 2,
         "jobkorea": 0
     },
     "jobs": [
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "(주)더바다관심기업 등록",
+            "title": "[더바다] 소프트웨어 개발자 채용",
+            "type": "백엔드/서버개발, 앱개발, 웹개발",
+            "location": "서울 성동구",
+            "career": "경력무관 · 정규직",
+            "education": "학력무관",
+            "employment": "정보 없음",
+            "deadline": "~01.25(월)",
+            "reg_date": "2시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55935139"
+        },
         {
             "site": "saramin",
             "site_name": "사람인",
@@ -18,39 +33,9 @@
             "education": "고졸↑",
             "employment": "정보 없음",
             "deadline": "~01.25(월)",
-            "reg_date": "9시간 전 등록",
+            "reg_date": "18시간 전 등록",
             "status": "",
             "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55933861"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "산일전기(주)",
-            "title": "[DXTeam] 제조 IT 시스템 및 설계 자동화 개발자 채용",
-            "type": "웹개발, SI개발, 모델링 외",
-            "location": "경기 안산시 단원구",
-            "career": "경력무관 · 정규직",
-            "education": "대학교(4년)↑",
-            "employment": "정보 없음",
-            "deadline": "채용시",
-            "reg_date": "17시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55932277"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)퓨처젠커머스",
-            "title": "[여주프리미엄아울렛] 전산실 상주근무자 채용(POS,타블릿)",
-            "type": "유지보수",
-            "location": "경기 여주시",
-            "career": "경력무관 · 정규직",
-            "education": "고졸↑",
-            "employment": "정보 없음",
-            "deadline": "~01.24(일)",
-            "reg_date": "21시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55931911"
         }
     ]
 }
