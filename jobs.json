@@ -1,26 +1,10 @@
 {
-    "updated_at": "2026-12-27 12:04:44",
-    "total": 1,
+    "updated_at": "2026-12-27 21:15:08",
+    "total": 0,
     "counts": {
         "alio": 0,
-        "saramin": 1,
+        "saramin": 0,
         "jobkorea": 0
     },
-    "jobs": [
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "(주)더바다관심기업 등록",
-            "title": "[더바다] 소프트웨어 개발자 채용",
-            "type": "백엔드/서버개발, 앱개발, 웹개발",
-            "location": "서울 성동구",
-            "career": "경력무관 · 정규직",
-            "education": "학력무관",
-            "employment": "정보 없음",
-            "deadline": "~01.25(월)",
-            "reg_date": "20시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55935139"
-        }
-    ]
+    "jobs": []
 }
