@@ -1,9 +1,9 @@
 {
-    "updated_at": "2027-01-01 19:27:38",
-    "total": 4,
+    "updated_at": "2027-01-02 04:10:06",
+    "total": 2,
     "counts": {
-        "alio": 3,
-        "saramin": 1,
+        "alio": 2,
+        "saramin": 0,
         "jobkorea": 0
     },
     "jobs": [
@@ -36,36 +36,6 @@
             "reg_date": "2026.12.30",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308487"
-        },
-        {
-            "site": "alio",
-            "site_name": "알리오",
-            "company": "경북대학교치과병원",
-            "title": "제8차 산업혁신기반구축사업 연구원(계약직) 채용",
-            "type": "공공기관 채용",
-            "location": "대구",
-            "career": "정보 없음",
-            "education": "정보 없음",
-            "employment": "비정규직",
-            "deadline": "27.01.17 D-15",
-            "reg_date": "2026.12.29",
-            "status": "진행중",
-            "link": "https://job.alio.go.kr/recruitview.do?idx=308433"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "판교테크노밸리호텔",
-            "title": "[코트야드 메리어트 서울 판교] IT Specialist 사원-주임급 채용",
-            "type": "SE(시스템엔지니어), 호텔",
-            "location": "경기 성남시 분당구",
-            "career": "경력무관 · 계약직",
-            "education": "대학(2,3년)↑",
-            "employment": "정보 없음",
-            "deadline": "~01.31(일)",
-            "reg_date": "4시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55978612"
         }
     ]
 }
