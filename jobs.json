@@ -1,9 +1,9 @@
 {
-    "updated_at": "2027-01-02 10:45:15",
-    "total": 3,
+    "updated_at": "2027-01-02 18:42:34",
+    "total": 2,
     "counts": {
         "alio": 2,
-        "saramin": 1,
+        "saramin": 0,
         "jobkorea": 0
     },
     "jobs": [
@@ -36,21 +36,6 @@
             "reg_date": "2026.12.30",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308487"
-        },
-        {
-            "site": "saramin",
-            "site_name": "사람인",
-            "company": "판교테크노밸리호텔",
-            "title": "[코트야드 메리어트 서울 판교] IT Specialist 사원-주임급 채용",
-            "type": "SE(시스템엔지니어), 호텔",
-            "location": "경기 성남시 분당구",
-            "career": "경력무관 · 계약직",
-            "education": "대학(2,3년)↑",
-            "employment": "정보 없음",
-            "deadline": "~01.31(일)",
-            "reg_date": "19시간 전 등록",
-            "status": "",
-            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55978612"
         }
     ]
 }
