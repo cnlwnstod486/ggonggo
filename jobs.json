@@ -1,9 +1,9 @@
 {
-    "updated_at": "2027-01-02 04:10:06",
-    "total": 2,
+    "updated_at": "2027-01-02 10:45:15",
+    "total": 3,
     "counts": {
         "alio": 2,
-        "saramin": 0,
+        "saramin": 1,
         "jobkorea": 0
     },
     "jobs": [
@@ -17,7 +17,7 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "무기계약직 \r\n\t\t\t\t\t\t\t\t\t\t외 1",
-            "deadline": "27.01.14 D-12",
+            "deadline": "27.01.14 D-11",
             "reg_date": "2026.12.30",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308530"
@@ -32,10 +32,25 @@
             "career": "정보 없음",
             "education": "정보 없음",
             "employment": "비정규직 \r\n\t\t\t\t\t\t\t\t\t\t외 3",
-            "deadline": "27.01.13 D-11",
+            "deadline": "27.01.13 D-10",
             "reg_date": "2026.12.30",
             "status": "진행중",
             "link": "https://job.alio.go.kr/recruitview.do?idx=308487"
+        },
+        {
+            "site": "saramin",
+            "site_name": "사람인",
+            "company": "판교테크노밸리호텔",
+            "title": "[코트야드 메리어트 서울 판교] IT Specialist 사원-주임급 채용",
+            "type": "SE(시스템엔지니어), 호텔",
+            "location": "경기 성남시 분당구",
+            "career": "경력무관 · 계약직",
+            "education": "대학(2,3년)↑",
+            "employment": "정보 없음",
+            "deadline": "~01.31(일)",
+            "reg_date": "19시간 전 등록",
+            "status": "",
+            "link": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55978612"
         }
     ]
 }
